@@ -46,7 +46,7 @@ importers:
         specifier: ^0.4.24
         version: 0.4.26(eslint@9.39.2)
       eslint-plugin-react-x:
-        specifier: ^2.6.4
+        specifier: 2.6.4
         version: 2.6.4(eslint@9.39.2)(typescript@5.9.3)
       globals:
         specifier: ^16.5.0
